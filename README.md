@@ -32,6 +32,10 @@ can read, search, and reuse everything in it.
   - *Ann Blackwell - Life and Headstone Reference.docx* — her life story and the facts needed for a headstone
   - *From Westerly - A Documented History of the Babcock Family.docx*
   - *The Girl from the Poorhouse (Fourth Edition).pdf* — Mary/Marietta Blackwell
+  - *Research Images and Documents/Three Keowns in Blue - Nathan John and Thomas Keown.pdf* (and its `keown-soldiers-paper.html` source) —
+    the Keown Civil War paper, revised 2026-12-02 (Nathan's 1896 death and California years corrected)
+  - *Babcock Side - Newspaper Life Events (CDNC 2026-11-29).md / .pdf* — a per-person timeline from California newspapers
+    (Rawleigh, Clarence, Hershel and their families), with the newspaper, date and page for each item
   - Records-request letters sent to Illinois State Archives and the Rome, NY City Clerk
 
 - **`Research Images and Documents/`** — photos of actual records, gravestones, obituaries,
